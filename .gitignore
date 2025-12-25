@@ -1,0 +1,18 @@
+# Neovim
+config/nvim/lazy-lock.json
+config/nvim/.luarc.json
+
+# Zsh
+*.zwc
+
+# Backup files
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive data
+*.key
+*.pem
+*.log
